@@ -26,4 +26,4 @@ any libraries. Show a small code snippet only where it explains something.
 What went wrong, what surprised us, what we'd do differently. (Optional.)
 
 ---
-<!-- Aim for 300-600 words. Mark anything not confirmed from the code, plan or history as [check]. -->
+<!-- Aim for about 1,000 words. Mark anything not confirmed from the code, plan or history as [check]. -->
