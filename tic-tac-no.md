@@ -21,8 +21,7 @@ for something minimalist, flat and modern instead. Claude mocked up options, and
 no grid lines) but with the text and the button from A.
 
 **Plan, review, build.** The plan was pushed for a quick review before anything was built. When it was built, the
-verdict was "hahahahahaha that is amazing". It sat committed for a week and went live on 16 Nov. On 4 Dec its own
-orange and lighter background were swapped for the site's grey and red so it matches the rest of the tracklist.
+verdict was "hahahahahaha that is amazing". It sat committed for a week and went live on 16 Nov.
 
 ## How it works
 - **You're X and always go first.** You place marks as normal. The computer answers with a fair move or a cheat.
@@ -62,7 +61,6 @@ orange and lighter background were swapped for the site's grey and red so it mat
 | Boredom also drops when you call it out | So spamming the button doesn't farm points | n/a |
 | Every cheat is animated | You have to see it cheat for the joke to work | n/a |
 | Flat tiles, no grid lines (option B, with A's text and button) | Minimalist, flat and modern | Pixel art (from the brief); mockup option A |
-| Site grey and red instead of its own orange | Match the rest of the tracklist | The original lighter background and orange (until 4 Dec) |
 | Upright on phones | A 3×3 board fits a portrait screen | n/a |
 
 ## Lessons
@@ -72,8 +70,6 @@ orange and lighter background were swapped for the site's grey and red so it mat
   music-flavoured insults ("Flipped the record. *Side B.*").
 - **Check whether a score is actually a score.** "Losses in a row" sounded fine until it turned out everyone would
   get the same number.
-- **Give each game its own look, then bring it into line.** Orange worked on its own, but next to the other games
-  it stood out, so it was matched to the site later.
 
 ---
 *feat. Grok & Claude*: the brief by the owner and Grok, the build by Claude.
