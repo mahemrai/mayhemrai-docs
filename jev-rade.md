@@ -32,6 +32,10 @@ peach panel with a thick stripe, which felt harsh, so it became a flat grey tile
 picked from a page of mockups. It was the first project on the site with server code, so it needed a proper
 launch plan. Bot protection went in before launch rather than after (more on that below).
 
+**After launch (7 Dec).** The owner's friends played it and sent feedback. "toilet?" came back torn for a toilet
+plunger, because Jev read it as "is it a toilet?". And a pug apparently wasn't small. That one turned out to be a
+question typed into the Guess box: the "Nope" was a wrong guess, not Jev's answer. Both got fixed the same day.
+
 **Parked:** part 2, where Jev guesses *your* thing. Jev can't write questions, so that needs a fixed question bank
 and a lot of precomputed answers. It's a weekend job, not an evening one. Asking by voice is also an idea on the
 shelf.
@@ -39,7 +43,8 @@ shelf.
 ## How it works
 - **Start the clock.** You get 90 seconds and 20 questions, whichever runs out first. The clock turns orange and
   pulses for the last 10 seconds.
-- **Ask anything yes/no**, up to 150 characters, casually if you like ("edible??"). Jev answers:
+- **Ask anything yes/no**, up to 150 characters, casually if you like ("edible??"). One word on its own
+  ("kitchen?", "toilet?") means "is it found in, used with or a kind of that?". Jev answers:
 
 | Jev's yes chance | Shown as |
 |---|---|
@@ -48,7 +53,8 @@ shelf.
 | 30% and below | **No**, with how sure it is |
 
 - **Guess whenever you like.** A wrong guess costs a question. A guess that's the right idea but too broad
-  ("dog" for a pug) gets "Close! Be more specific" for free. Synonyms, brands and typos count.
+  ("dog" for a pug) gets "Close! Be more specific" for free. Synonyms, brands and typos count. If what you
+  typed looks like a question, the game checks with you before spending a go on it.
 - **Two free hints**, in order: the category, then a hand-written clue ("Anyone can play it. Nobody should.").
   Work out the category yourself and you skip straight to the clue.
 - **The log** keeps every question, newest first, with Jev's answer and a bar for how sure it was.
@@ -135,11 +141,18 @@ sequenceDiagram
 | "Close" guesses are free | "Dog" for a pug shouldn't cost you | Broad guesses winning outright |
 | Jev rates your loss | A roast that fits how you actually played | Fixed roasts |
 | Turnstile from day one | A script shouldn't be able to start game after game | Adding it only if abuse showed up |
+| One word means "found in, used with, or a kind of" | "toilet?" for a toilet plunger should be a yes | Reading it literally ("is it a toilet?"), which came back torn |
+| Size words spelled out for Jev | A pug is small, but not tiny or hand-held | Leaving it to Jev, which called a pug tiny |
+| Guess double-checks anything that looks like a question | A question sent as a guess just gets "Nope" and costs a go | n/a |
 | Flat grey "How it works" tile, four short rules | Easier on the eye, less cluttered | A peach box with a stripe; a white card; a black card |
 
 ## Lessons
 - **Test the questions people actually type.** "Is it a thing?" and "ok a pet?" read fine to a person and wrong
   to Jev until the instructions said how a 20 Questions player means them.
+- **Ask what the player actually tapped.** "Jev says a pug isn't small" looked like a bad answer. It was a
+  question typed into Guess, so the fix was on the page, not in Jev's instructions.
+- **Fix the rule, not the example.** Adding "toilet?" as an example fixed the toilet but not "phone?" for a
+  charger. A general rule helped more, and an honest "torn" for a vague one-word question is fair.
 - **Funny and hard aren't the same.** The cheeky list was more fun to write than to play. Plain everyday things
   with the jokes in the hints worked better.
 - **Server code changes the launch.** A static page goes live with one command. A page with a key needs secrets,
