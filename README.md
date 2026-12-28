@@ -9,10 +9,11 @@ wrong along the way. They're written up after the fact, from the code, the plans
 
 | # | Doc | Live since |
 |---|---|---|
-| 01 | [Jev-rade](jev-rade.md) | 6 Dec 2026 |
-| 02 | [Tic Tac No](tic-tac-no.md) | 16 Nov 2026 |
-| 03 | [Hold My Beer](hold-my-beer.md) | 8 Nov 2026 |
-| 04 | [Space Drift](space-drift.md) | 5 Nov 2026 |
-| 05 | [Hello World](hello-world.md) | 5 Nov 2026 |
+| 01 | [Pint of No Return](pint-of-no-return.md) | 28 Dec 2026 |
+| 02 | [Jev-rade](jev-rade.md) | 6 Dec 2026 |
+| 03 | [Tic Tac No](tic-tac-no.md) | 16 Nov 2026 |
+| 04 | [Hold My Beer](hold-my-beer.md) | 8 Nov 2026 |
+| 05 | [Space Drift](space-drift.md) | 5 Nov 2026 |
+| 06 | [Hello World](hello-world.md) | 5 Nov 2026 |
 
 Newest first, like the homepage. New docs go at the top and follow [TEMPLATE.md](TEMPLATE.md).
