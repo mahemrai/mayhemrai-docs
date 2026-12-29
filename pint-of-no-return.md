@@ -38,7 +38,7 @@ on a slide you swipe through.
 **Launch (28 Dec).** The same bot check as Jev-rade went in, and the doors opened.
 
 ## How it works
-- **Look around the stage.** Tap anything that looks off. There are six clues, plus things that only get you a remark.
+- **Look around the stage.** Tap anything that looks off. Some of it is evidence, some only gets you a remark.
   Looking is free, and you can come back whenever you like.
 - **Ask away.** Tap a suggested question or show someone a clue. Each costs one of your fifteen, shared between all
   three suspects.
